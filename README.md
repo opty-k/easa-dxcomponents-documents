@@ -38,7 +38,7 @@ npm install
 ## Changes - build/publish to PEGA
 Ensure correct ruleset/ruleset version is set in tasks.config.json, target app must be default app of operator 
 ```shell
-npm run buildComponent
+npm run buildAllComponents
 ```
 ```shell
 npm run authenticate

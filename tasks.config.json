@@ -33,7 +33,7 @@
         "archiveRulesetVersion": "01-01-01"
     },
     "component": {
-        "library": "ExtOffline",
+        "library": "Extensions",
         "type": "",
         "version": "0.0.1",
         "subtype": "",
@@ -41,6 +41,6 @@
         "icon": ""
     },
     "usePromotedWebPack": false,
-    "libraryModeCL": true,
+    "libraryModeCL": false,
     "showDebug": false
 }
