@@ -1,0 +1,47 @@
+{
+  "name": "Pega_EASA_DownloadPDF",
+  "label": "Generate PDF",
+  "description": "Generate or download a PDF from D_DownloadPDF. Passes DocumentID (doc type) and a free ReferenceKey from the open instance. Replaces UI Kit Call View on Constellation.",
+  "organization": "Pega",
+  "version": "1.0.0",
+  "library": "EASA",
+  "allowedApplications": [],
+  "componentKey": "Pega_EASA_DownloadPDF",
+  "type": "Widget",
+  "subtype": "CASE",
+  "properties": [
+    {
+      "name": "dataPage",
+      "label": "Data page",
+      "format": "TEXT",
+      "defaultValue": "D_DownloadPDF"
+    },
+    {
+      "name": "documentIdProperty",
+      "label": "Document ID property",
+      "format": "TEXT",
+      "defaultValue": ".DocumentID"
+    },
+    {
+      "name": "referenceKey",
+      "label": "Reference key",
+      "format": "TEXT"
+    },
+    {
+      "name": "applicationName",
+      "label": "Application name",
+      "format": "TEXT"
+    },
+    {
+      "name": "buttonLabel",
+      "label": "Button label",
+      "format": "TEXT",
+      "defaultValue": "Generate PDF"
+    }
+  ],
+  "defaultConfig": {
+    "dataPage": "D_DownloadPDF",
+    "documentIdProperty": ".DocumentID",
+    "buttonLabel": "Generate PDF"
+  }
+}
